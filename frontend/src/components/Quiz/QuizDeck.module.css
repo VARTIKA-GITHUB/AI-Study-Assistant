@@ -1,0 +1,41 @@
+.deck {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.counter {
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.navBtn {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+
+.navBtn:hover:not(:disabled) {
+  background: #f3f4f6;
+}
+
+.submitBtn {
+  background: var(--color-success);
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #16a34a;
+}
