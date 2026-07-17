@@ -13,6 +13,44 @@ Not a chatbot. You paste notes, the AI returns structured data, and the UI turns
 - 🔁 **Retest Wrong Answers** — auto-generates a fresh quiz on just the topics you missed
 - 💥 **Bulletproof failure handling** — bad AI output, timeouts, rate limits, race conditions — all handled without crashing
 ---
+## 🏗️ How it works
+React (Vite) → Express Backend → Gemini API
+
+Your Gemini API key never touches the frontend. The backend prompts Gemini for **strict JSON only**, validates the shape before trusting it, and only then hands it to the UI. Raw AI text is never shown to the user.
+
+---
+
+## 🚀 Quick Start
+
+**1. Get a Gemini API key** → [aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)
+
+**2. Backend**
+```bash
+cd backend
+npm install
+```
+Create `.env`:
+GEMINI_API_KEY=your_key_here
+PORT=5000
+GEMINI_MODEL=gemini-3.5-flash
+```bash
+npm run dev
+```
+
+**3. Frontend**
+```bash
+cd frontend
+npm install
+```
+Create `.env`:
+VITE_API_BASE_URL=http://localhost:5000/api
+```bash
+npm run dev
+```
+
+Open `http://localhost:5173` and start studying. 🎓
+
+---
 
 ## 🛡️ Failure Handling
 
