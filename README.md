@@ -5,6 +5,8 @@ Turn your notes into flashcards and quizzes — powered by Gemini AI, built with
 Not a chatbot. You paste notes, the AI returns structured data, and the UI turns it into something you can actually study with.
 
 ---
+##Video Link 
+https://drive.google.com/file/d/1TMUWATyuiO9t1WfLWv7TfgBdMiPyKY6u/view?usp=drive_link
 
 ## ✨ What it does
 
